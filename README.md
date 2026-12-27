@@ -33,3 +33,11 @@ I made this so i can use my old wired headphones and try to make a mp3 player / 
 | **5** | Tactile Push Button | [Buy Here](https://makerbazar.in/products/tactile-push-button?variant=45858433007856) | ₹45.00 | 1 | ₹45.00 |
 | **6** | Tactile Push Button Switch Cap | [Buy Here](https://makerbazar.in/products/tactile-push-button-switch-cap?variant=46785064960240) | ₹30.00 | 1 | ₹30.00 |
 | | **Project Grand Total** | | | | **₹2,377.00** |
+
+### Build Image
+Well everything works already But I accidentally burned by Display so I use Serial monitor 
+for now as display its working and added images of the Mypods case and everything too and also I can't use the thing on the inside case as I have to connect the esp32 with mobile and the case is compact as well as I have to permanently fix the middle partition but I can't do it now I have to replace the display .
+The video shows the working of the Mypods on breadboard.
+
+
+![Mypod Case](Images/TopVMyPod.jpg)
