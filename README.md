@@ -38,7 +38,8 @@ I made this so i can use my old wired headphones and try to make a mp3 player / 
 Well everything works already But I accidentally burned by Display so I use Serial monitor 
 for now as display its working and added images of the Mypods case and everything too and also I can't use the thing on the inside case as I have to connect the esp32 with mobile and the case is compact as well as I have to permanently fix the middle partition but I can't do it now I have to replace the display .
 The video shows the working of the Mypods on breadboard.
-
+Video link :
+https://youtu.be/aC8ZZ1NS-GM?si=PXH9S4fBb4PsK444
 
 ![Mypod Case](Images/RvMypod.jpg)
 ![Mypod Case](Images/TopvMypod.jpg)
