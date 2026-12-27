@@ -40,4 +40,4 @@ for now as display its working and added images of the Mypods case and everythin
 The video shows the working of the Mypods on breadboard.
 
 
-![Mypod Case](Images/TopVMyPod.jpg)
+![Mypod Case](Images/TopvMyPod.jpg)
