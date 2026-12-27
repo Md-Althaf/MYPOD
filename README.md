@@ -46,4 +46,4 @@ The video shows the working of the Mypods on breadboard.
 
 ![Mypod Case](Images/Mpimg03.jpg)
 ![Mypod Case](Images/Mpbackimg.jpg)
-![Mypod Case](Images/TopvMypod.jpg)
+![Mypod Case](Images/Mpbackc.jpg)
